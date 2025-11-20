@@ -1,10 +1,8 @@
 package org.example;
 
 import com.google.gson.Gson;
-import com.sun.net.httpserver.HttpServer;
 
 import java.io.IOException;
-import java.net.InetSocketAddress;
 import java.net.URI;
 import java.net.URISyntaxException;
 import java.net.http.HttpClient;
@@ -27,8 +25,6 @@ public class Main {
 
         String json = response.body();
         Gson gson = new Gson();
-
-//        System.out.println(json);
 
         Joke joke = gson.fromJson(json, Joke.class);
 
